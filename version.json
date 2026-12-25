@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "download_url": "https://github.com/upisvgssg8/premtwik/releases/latest/download/FRAGX.exe",
-  "changelog": "Initial release with automatic GitHub updater.",
+  "changelog": "Update to v1.0.1.",
   "mandatory": false
 }
