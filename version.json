@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "download_url": "https://github.com/upisvgssg8/premtwik/releases/latest/download/FRAGX.exe",
-  "changelog": "New tweaks, Other tab with wallpaper and wireless battery display.",
+  "changelog": "New Laptop tab, Intel CPU and iGPU tweaks, better fullscreen, smoother interface and taskbar battery display.",
   "mandatory": false
 }
